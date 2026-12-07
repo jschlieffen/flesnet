@@ -7,7 +7,15 @@
 #include "TimesliceInputArchive.hpp"
 #include "TimesliceSource.hpp"
 #include "TimesliceAutoSource.hpp"
+#include "CommonOptions.hpp"
+#include "System.hpp"
+#include "log.hpp"
+#include "log_program_options.hpp"
+#include <boost/program_options.hpp>
 #include <boost/program_options/options_description.hpp>
+#include <boost/program_options/variables_map.hpp>
+#include <stdexcept>
+#include <string>
 #include <chrono>
 #include <memory>
 #include <ratio>
@@ -47,7 +55,12 @@ void timeslice_sources_options::parse_options(int argc, char* argv[]){
   boost::program_options::variables_map vm;
   boost::program_options::store(boost::program_options::parse_command_line(argc, argv, desc), vm);
   boost::program_options::notify(vm);
-  logging::add_console(static_cast<severity_level>(1));
+  try {
+    auto options = fles::log_options(vm);
+    logging::setup(options);
+  } catch (std::runtime_error const& e) {
+    throw ParametersException(e.what());
+  }
   if (vm.count("help") != 0u) {
     std::cout << "archive_validator, git revision " << g_GIT_REVISION << std::endl;
     std::cout << desc << std::endl;

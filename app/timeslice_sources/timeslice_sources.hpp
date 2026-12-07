@@ -12,6 +12,11 @@
 #include "lib/fles_ipc/MicrosliceOutputArchive.hpp"
 #include "lib/fles_ipc/TimesliceAutoSource.hpp"
 
+class ParametersException : public std::runtime_error {
+public:
+  explicit ParametersException(const std::string& what_arg = "")
+      : std::runtime_error(what_arg) {}
+};
 
 struct timeslice_sources_options {
   timeslice_sources_options(int argc, char* argv[]) { parse_options(argc, argv); }
