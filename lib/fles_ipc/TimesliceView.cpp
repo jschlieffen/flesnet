@@ -12,7 +12,7 @@
 #include <iostream>
 #include <memory>
 #include <utility>
-
+#include <stdexcept>
 namespace fles {
 
 TimesliceView::TimesliceView(
@@ -22,14 +22,21 @@ TimesliceView::TimesliceView(
     : managed_shm_(std::move(managed_shm)), work_item_(std::move(work_item)),
       timeslice_item_(timeslice_item) {
 
-  timeslice_descriptor_ = timeslice_item.ts_desc;
+  const auto& block = TimesliceShmDescriptorBlock::from_handle(
+      *managed_shm_, timeslice_item_.desc_handle, timeslice_item_.data.size());
+  timeslice_descriptor_ = block.ts_desc;
+  if (timeslice_descriptor_.num_components != timeslice_item_.data.size()) {
+    throw std::runtime_error("TimesliceView: invalid work item, component "
+                             "count mismatch");
+  }
+  tsc_desc_.assign(block.tsc_desc(), block.tsc_desc() + block.num_components);
 
   // initialize access pointer vectors
   data_ptr_.resize(num_components());
   desc_ptr_.resize(num_components());
 
   for (size_t c = 0; c < num_components(); ++c) {
-    desc_ptr_.at(c) = &timeslice_item_.tsc_desc.at(c);
+    desc_ptr_.at(c) = &tsc_desc_.at(c);
     data_ptr_.at(c) = static_cast<uint8_t*>(
         managed_shm_->get_address_from_handle(timeslice_item_.data.at(c)));
   }

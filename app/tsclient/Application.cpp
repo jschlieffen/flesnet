@@ -242,6 +242,9 @@ void Application::run() {
     if (par_.rate_limit() != 0.0) {
       rate_limit_delay();
     }
+    auto now = std::chrono::system_clock::now();
+    std::time_t now_time = std::chrono::system_clock::to_time_t(now);
+    std::cout<<"putting timeslice into shm: "<<ts->index()<< "at: "<<std::ctime(&now_time)<<std::endl;
     for (auto& sink : sinks_) {
       sink->put(ts);
     }

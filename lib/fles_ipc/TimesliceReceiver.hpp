@@ -99,8 +99,7 @@ private:
   TimesliceView* do_get() override {
     if (eos_) {
       return nullptr;
-    }
-
+    }      
     while (auto item = worker_.get()) {
       fles::TimesliceShmWorkItem timeslice_item;
       std::istringstream istream(item->payload());
@@ -131,13 +130,6 @@ private:
                     << std::endl;
           continue;
         }
-      }
-
-      if (timeslice_item.tsc_desc.size() !=
-              timeslice_item.ts_desc.num_components ||
-          timeslice_item.data.size() != timeslice_item.ts_desc.num_components) {
-        throw std::runtime_error("TimesliceReceiver: invalid work item, "
-                                 "component count mismatch");
       }
 
       return new TimesliceView(managed_shm_, item, timeslice_item); // NOLINT

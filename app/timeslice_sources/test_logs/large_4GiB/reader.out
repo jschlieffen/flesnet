@@ -1,0 +1,252 @@
+[17:31:46] INFO: connected to item distributor ipc://@fles_in
+TimesliceReceiver: opened shared memory fles_in {864b795e-e765-4a22-be2e-32616313648a}
+[17:31:47] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:47] STATUS: all microslices of component 1 are correct
+[17:31:47] STATUS: timeslice: 0ok
+[17:31:47] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 400013328 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:47] STATUS: all microslices of component 1 are correct
+[17:31:47] STATUS: timeslice: 0ok
+[17:31:47] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:48] STATUS: all microslices of component 1 are correct
+[17:31:48] STATUS: timeslice: 0ok
+[17:31:48] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 600019904 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:48] STATUS: all microslices of component 1 are correct
+[17:31:48] STATUS: timeslice: 0ok
+[17:31:48] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 400013328 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:48] STATUS: all microslices of component 1 are correct
+[17:31:48] STATUS: timeslice: 0ok
+[17:31:48] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 800026480 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:48] STATUS: all microslices of component 1 are correct
+[17:31:48] STATUS: timeslice: 0ok
+[17:31:48] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:48] STATUS: all microslices of component 1 are correct
+[17:31:48] STATUS: timeslice: 0ok
+[17:31:49] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 600019904 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:49] STATUS: all microslices of component 1 are correct
+[17:31:49] STATUS: timeslice: 0ok
+[17:31:49] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1000033056 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:49] STATUS: all microslices of component 1 are correct
+[17:31:49] STATUS: timeslice: 0ok
+[17:31:49] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 400013328 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:49] STATUS: all microslices of component 1 are correct
+[17:31:49] STATUS: timeslice: 0ok
+[17:31:49] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 800026480 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:49] STATUS: all microslices of component 1 are correct
+[17:31:49] STATUS: timeslice: 0ok
+[17:31:50] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1200039632 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:50] STATUS: all microslices of component 1 are correct
+[17:31:50] STATUS: timeslice: 0ok
+[17:31:50] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:50] STATUS: all microslices of component 1 are correct
+[17:31:50] STATUS: timeslice: 0ok
+[17:31:50] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1400046208 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:50] STATUS: all microslices of component 1 are correct
+[17:31:50] STATUS: timeslice: 0ok
+[17:31:50] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 600019904 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:50] STATUS: all microslices of component 1 are correct
+[17:31:50] STATUS: timeslice: 0ok
+[17:31:51] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1000033056 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:51] STATUS: all microslices of component 1 are correct
+[17:31:51] STATUS: timeslice: 0ok
+[17:31:51] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1600052784 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:51] STATUS: all microslices of component 1 are correct
+[17:31:51] STATUS: timeslice: 0ok
+[17:31:51] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 400013328 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:51] STATUS: all microslices of component 1 are correct
+[17:31:51] STATUS: timeslice: 0ok
+[17:31:51] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1800059360 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:51] STATUS: all microslices of component 1 are correct
+[17:31:51] STATUS: timeslice: 0ok
+[17:31:52] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 800026480 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:52] STATUS: all microslices of component 1 are correct
+[17:31:52] STATUS: timeslice: 0ok
+[17:31:52] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1200039632 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:52] STATUS: all microslices of component 1 are correct
+[17:31:52] STATUS: timeslice: 0ok
+[17:31:52] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2000065936 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:52] STATUS: all microslices of component 1 are correct
+[17:31:52] STATUS: timeslice: 0ok
+[17:31:52] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:52] STATUS: all microslices of component 1 are correct
+[17:31:52] STATUS: timeslice: 0ok
+[17:31:52] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2200072512 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:53] STATUS: all microslices of component 1 are correct
+[17:31:53] STATUS: timeslice: 0ok
+[17:31:53] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1400046208 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:53] STATUS: all microslices of component 1 are correct
+[17:31:53] STATUS: timeslice: 0ok
+[17:31:53] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 600019904 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:53] STATUS: all microslices of component 1 are correct
+[17:31:53] STATUS: timeslice: 0ok
+[17:31:53] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2400079088 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:53] STATUS: all microslices of component 1 are correct
+[17:31:53] STATUS: timeslice: 0ok
+[17:31:53] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1000033056 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:53] STATUS: all microslices of component 1 are correct
+[17:31:53] STATUS: timeslice: 0ok
+[17:31:54] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1600052784 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:54] STATUS: all microslices of component 1 are correct
+[17:31:54] STATUS: timeslice: 0ok
+[17:31:54] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2600085664 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:54] STATUS: all microslices of component 1 are correct
+[17:31:54] STATUS: timeslice: 0ok
+[17:31:54] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 400013328 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:54] STATUS: all microslices of component 1 are correct
+[17:31:54] STATUS: timeslice: 0ok
+[17:31:54] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2800092240 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:54] STATUS: all microslices of component 1 are correct
+[17:31:54] STATUS: timeslice: 0ok
+[17:31:55] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1800059360 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:55] STATUS: all microslices of component 1 are correct
+[17:31:55] STATUS: timeslice: 0ok
+[17:31:55] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 800026480 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:55] STATUS: all microslices of component 1 are correct
+[17:31:55] STATUS: timeslice: 0ok
+[17:31:55] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 3000098816 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:55] STATUS: all microslices of component 1 are correct
+[17:31:55] STATUS: timeslice: 0ok
+[17:31:55] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1200039632 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:55] STATUS: all microslices of component 1 are correct
+[17:31:55] STATUS: timeslice: 0ok
+[17:31:56] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2000065936 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:56] STATUS: all microslices of component 1 are correct
+[17:31:56] STATUS: timeslice: 0ok
+[17:31:56] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 3200105392 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:56] STATUS: all microslices of component 1 are correct
+[17:31:56] STATUS: timeslice: 0ok
+[17:31:56] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 200006752 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:56] STATUS: all microslices of component 1 are correct
+[17:31:56] STATUS: timeslice: 0ok
+[17:31:56] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 3400111968 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:56] STATUS: all microslices of component 1 are correct
+[17:31:56] STATUS: timeslice: 0ok
+[17:31:56] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2200072512 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:57] STATUS: all microslices of component 1 are correct
+[17:31:57] STATUS: timeslice: 0ok
+[17:31:57] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1400046208 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:57] STATUS: all microslices of component 1 are correct
+[17:31:57] STATUS: timeslice: 0ok
+[17:31:57] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 3600118544 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:57] STATUS: all microslices of component 1 are correct
+[17:31:57] STATUS: timeslice: 0ok
+[17:31:57] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 600019904 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:57] STATUS: all microslices of component 1 are correct
+[17:31:57] STATUS: timeslice: 0ok
+[17:31:57] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 3800125120 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:57] STATUS: all microslices of component 1 are correct
+[17:31:57] STATUS: timeslice: 0ok
+[17:31:58] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2400079088 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:58] STATUS: all microslices of component 1 are correct
+[17:31:58] STATUS: timeslice: 0ok
+[17:31:58] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1000033056 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:58] STATUS: all microslices of component 1 are correct
+[17:31:58] STATUS: timeslice: 0ok
+[17:31:58] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 4000131696 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:58] STATUS: all microslices of component 1 are correct
+[17:31:58] STATUS: timeslice: 0ok
+[17:31:58] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 1600052784 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:58] STATUS: all microslices of component 1 are correct
+[17:31:58] STATUS: timeslice: 0ok
+[17:31:59] STATUS: all microslices of component 0 are correct
+ts 0: descriptor found in shm at offset 2600085664 (magic 0x44535446, 2 components)
+test val: 2
+[17:31:59] STATUS: all microslices of component 1 are correct
+[17:31:59] STATUS: timeslice: 0ok

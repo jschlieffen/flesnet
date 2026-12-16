@@ -10,6 +10,7 @@
 #include <boost/uuid/uuid.hpp>
 #include <cstddef>
 #include <memory>
+#include <vector>
 // The accessors using std::span need C++20. This header is also used by C++17
 // projects.
 #if __has_include(<span>)
@@ -41,6 +42,9 @@ public:
   /// changes when the producer creates a new segment.
   [[nodiscard]] const boost::uuids::uuid& shm_uuid() const {
     return timeslice_item_.shm_uuid;
+  }
+    [[nodiscard]] std::ptrdiff_t desc_handle() const {
+    return timeslice_item_.desc_handle;
   }
 
 #ifdef __cpp_lib_span
@@ -78,6 +82,7 @@ private:
   std::shared_ptr<boost::interprocess::managed_shared_memory> managed_shm_;
   std::shared_ptr<const Item> work_item_;
   fles::TimesliceShmWorkItem timeslice_item_;
+  std::vector<TimesliceComponentDescriptor> tsc_desc_;
 };
 
 } // namespace fles

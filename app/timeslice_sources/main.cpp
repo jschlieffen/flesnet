@@ -30,7 +30,7 @@ int main(int argc, char* argv[]){
     timeslice_sources_class foo;
     //std::vector<std::tuple<int,int>> data;
 
-    foo.Application(options.inputs);
+    foo.Application(options.inputs, options.check_sink, options.input_files,options.output_uris);
     return 0;
 
 

@@ -35,7 +35,6 @@ public:
   [[nodiscard]] uint64_t num_core_microslices() const {
     return timeslice_descriptor_.num_core_microslices;
   }
-
   /// Retrieve the number of microslices for a given component.
   [[nodiscard]] uint64_t num_microslices(uint64_t component) const {
     return desc_ptr_[component]->num_microslices;

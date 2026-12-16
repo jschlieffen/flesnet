@@ -1,0 +1,1 @@
+/home/htc/jschlieffen/flesnet_sink/flesnet/build/./tsclient -i file:/scratch/htc/jschlieffen/tsa_files_sink/multicomp.tsa -o shm:fles_in\?size=1GiB --log-file /home/htc/jschlieffen/flesnet_sink/flesnet/app/timeslice_sources/test_logs/multicomp_1GiB/writer.log --log-file-level STATUS 

@@ -1,0 +1,608 @@
+[17:31:01] INFO: Creating shared memory segment 'fles_in' of size 1.074 GB
+[17:31:01] INFO: worker connected: AutoSource at PID 217673 (s1/o0/p0/g0/w2)
+putting timeslice into shm: 0at: Wed Dec 16 17:31:01 2026
+
+original raw start_time: 0, start_time(): 0
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:02 2026
+
+original raw start_time: 0, start_time(): 600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:03 2026
+
+original raw start_time: 0, start_time(): 700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:03 2026
+
+original raw start_time: 0, start_time(): 800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:03 2026
+
+original raw start_time: 0, start_time(): 900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:03 2026
+
+original raw start_time: 0, start_time(): 1000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:03 2026
+
+original raw start_time: 0, start_time(): 1100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:05 2026
+
+original raw start_time: 0, start_time(): 1800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 1900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 2000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 2100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 2200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 2300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:06 2026
+
+original raw start_time: 0, start_time(): 2400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 2500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 2600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 2700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 2800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 2900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 3000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:07 2026
+
+original raw start_time: 0, start_time(): 3100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:08 2026
+
+original raw start_time: 0, start_time(): 3800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:09 2026
+
+original raw start_time: 0, start_time(): 3900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:09 2026
+
+original raw start_time: 0, start_time(): 4000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:09 2026
+
+original raw start_time: 0, start_time(): 4100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:17 2026
+
+original raw start_time: 0, start_time(): 4200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:17 2026
+
+original raw start_time: 0, start_time(): 4300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:17 2026
+
+original raw start_time: 0, start_time(): 4400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:18 2026
+
+original raw start_time: 0, start_time(): 4500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:20 2026
+
+original raw start_time: 0, start_time(): 4600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:20 2026
+
+original raw start_time: 0, start_time(): 4700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:20 2026
+
+original raw start_time: 0, start_time(): 4800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:20 2026
+
+original raw start_time: 0, start_time(): 4900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:20 2026
+
+original raw start_time: 0, start_time(): 5000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:21 2026
+
+original raw start_time: 0, start_time(): 5600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 5700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 5800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 5900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 6000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 6100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:22 2026
+
+original raw start_time: 0, start_time(): 6200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:23 2026
+
+original raw start_time: 0, start_time(): 6900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:24 2026
+
+original raw start_time: 0, start_time(): 7800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 7900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:25 2026
+
+original raw start_time: 0, start_time(): 8500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 8600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 8700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 8800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 8900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 9000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 9100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:26 2026
+
+original raw start_time: 0, start_time(): 9200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 9900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:27 2026
+
+original raw start_time: 0, start_time(): 10000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:28 2026
+
+original raw start_time: 0, start_time(): 10600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 10700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 10800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 10900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 11000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 11100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 11200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 11300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:29 2026
+
+original raw start_time: 0, start_time(): 11400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 11500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 11600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 11700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 11800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 11900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:30 2026
+
+original raw start_time: 0, start_time(): 12000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:31 2026
+
+original raw start_time: 0, start_time(): 12700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:32 2026
+
+original raw start_time: 0, start_time(): 12800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:32 2026
+
+original raw start_time: 0, start_time(): 12900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:32 2026
+
+original raw start_time: 0, start_time(): 13000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:33 2026
+
+original raw start_time: 0, start_time(): 13800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:34 2026
+
+original raw start_time: 0, start_time(): 13900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:34 2026
+
+original raw start_time: 0, start_time(): 14000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:34 2026
+
+original raw start_time: 0, start_time(): 14100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:34 2026
+
+original raw start_time: 0, start_time(): 14200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 14900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:35 2026
+
+original raw start_time: 0, start_time(): 15000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:36 2026
+
+original raw start_time: 0, start_time(): 15800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 15900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 16000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 16100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 16200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 16300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:37 2026
+
+original raw start_time: 0, start_time(): 16400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:38 2026
+
+original raw start_time: 0, start_time(): 16500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:38 2026
+
+original raw start_time: 0, start_time(): 16600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:38 2026
+
+original raw start_time: 0, start_time(): 16700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:38 2026
+
+original raw start_time: 0, start_time(): 16800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:38 2026
+
+original raw start_time: 0, start_time(): 16900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:39 2026
+
+original raw start_time: 0, start_time(): 17600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:40 2026
+
+original raw start_time: 0, start_time(): 17700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:40 2026
+
+original raw start_time: 0, start_time(): 17800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:40 2026
+
+original raw start_time: 0, start_time(): 17900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:40 2026
+
+original raw start_time: 0, start_time(): 18000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:40 2026
+
+original raw start_time: 0, start_time(): 18100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:41 2026
+
+original raw start_time: 0, start_time(): 18900
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19000
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19100
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19200
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19300
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19400
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19500
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19600
+putting timeslice into shm: 0at: Wed Dec 16 17:31:42 2026
+
+original raw start_time: 0, start_time(): 19700
+putting timeslice into shm: 0at: Wed Dec 16 17:31:43 2026
+
+original raw start_time: 0, start_time(): 19800
+putting timeslice into shm: 0at: Wed Dec 16 17:31:43 2026
+
+[17:31:43] INFO: waiting for shm buffer to empty
+[17:31:43] INFO: press Ctrl-C to abort
+[17:31:43] INFO: worker disconnected: AutoSource at PID 217673 (s1/o0/p0/g0/w2) (worker is shutting down)
+[17:31:43] INFO: total timeslices processed: 200
+[17:31:43] INFO: Removing shared memory segment 'fles_in'
+[17:31:43] INFO: exiting
+original raw start_time: 0, start_time(): 19900

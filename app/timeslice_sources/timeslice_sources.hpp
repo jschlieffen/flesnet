@@ -23,13 +23,17 @@ struct timeslice_sources_options {
   void parse_options(int argc, char* argv[]);
 
   std::vector<std::string> inputs;
+  std::vector<std::string> input_files;
+  bool check_sink;
+  std::vector<std::string> output_uris;
   //std::string output;
 };
 
 class timeslice_sources_class{
 
     public:
-        void Application(const std::vector<std::string>& inputs);
+        void Application(const std::vector<std::string>& inputs,const bool check_sink, 
+                         const std::vector<std::string>& input_files, const std::vector<std::string>& output_uris);
             static boost::program_options::options_description
             optionsDescription();
 };

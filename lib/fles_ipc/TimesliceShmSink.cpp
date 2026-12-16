@@ -6,6 +6,9 @@
 #include "SubTimeslice.hpp"
 #include "Timeslice.hpp"
 #include "Utility.hpp"
+#include "TimesliceComponentDescriptor.hpp"
+#include "TimesliceDescriptor.hpp"
+#include <vector>
 #include <algorithm>
 #include <chrono>
 #include <cstdint>
@@ -24,21 +27,18 @@ TimesliceShmSink::TimesliceShmSink(zmq::context_t& context,
 
 void TimesliceShmSink::put(std::shared_ptr<const Timeslice> timeslice) {
   handle_completions();
-
+      std::cout << "original raw start_time: "
+            << timeslice->timeslice_descriptor_.start_time
+            << ", start_time(): " << timeslice->start_time() << '\n';
   const uint64_t id = timeslice->index();
-
-  tsb::StDescriptor desc;
-  desc.start_time_ns = timeslice->start_time();
-  desc.duration_ns = timeslice->duration();
-  desc.flags = timeslice->flags();
+  const uint64_t num_components = timeslice->num_components();
+  TimesliceDescriptor ts_desc = timeslice->timeslice_descriptor_;
+  std::vector<TimesliceComponentDescriptor> tsc_desc;
+  tsc_desc.reserve(num_components);
   uint64_t size = 0;
-  for (uint64_t c = 0; c < timeslice->num_components(); ++c) {
-    tsb::StComponentDescriptor& component = desc.components.emplace_back();
-    component.ms_data_offset = static_cast<std::ptrdiff_t>(size);
-    component.ms_data_size = timeslice->size_component(c);
-    component.num_microslices = timeslice->num_microslices(c);
-    component.flags = timeslice->desc_ptr_[c]->flags;
-    size += component.ms_data_size;
+  for (uint64_t c = 0; c < num_components; ++c) {
+    tsc_desc.push_back(*timeslice->desc_ptr_[c]);
+    size += tsc_desc.back().size;
   }
 
   if (size > m_buffer.get_size()) {
@@ -59,17 +59,18 @@ void TimesliceShmSink::put(std::shared_ptr<const Timeslice> timeslice) {
     std::this_thread::sleep_for(std::chrono::milliseconds(10));
     handle_completions();
   }
-
-  for (uint64_t c = 0; c < timeslice->num_components(); ++c) {
-    const auto& component = desc.components[c];
-    std::memcpy(buffer + component.ms_data_offset, timeslice->data_ptr_[c],
-                component.ms_data_size);
+  std::vector<std::ptrdiff_t> offsets;
+  offsets.reserve(num_components);
+  uint64_t position = 0;
+  for (uint64_t c = 0; c < num_components; ++c) {
+    std::memcpy(buffer + position, timeslice->data_ptr_[c], tsc_desc[c].size);
+    offsets.push_back(m_buffer.offset_of(buffer) +
+                      static_cast<std::ptrdiff_t>(position));
+    position += tsc_desc[c].size;
   }
 
-  for (auto& component : desc.components) {
-    component.ms_data_offset += m_buffer.offset_of(buffer);
-  }
-  m_buffer.send_work_item(id, desc, reinterpret_cast<std::uintptr_t>(buffer));
+  m_buffer.send_work_item(ts_desc, tsc_desc, offsets,
+                          reinterpret_cast<std::uintptr_t>(buffer));
 }
 
 void TimesliceShmSink::handle_completions() {

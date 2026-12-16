@@ -1,0 +1,802 @@
+[17:30:58] INFO: connected to item distributor ipc://@fles_in
+TimesliceReceiver: opened shared memory fles_in {49f95d2b-2e5e-4087-a9d4-6f0271d28a47}
+ts 0: descriptor found in shm at offset 103552 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 206880 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 310208 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 413536 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 516864 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 620192 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 723520 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 826848 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 930176 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1033504 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1136832 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1240160 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 103552 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 206880 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1343488 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1446816 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1550144 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 310208 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1653472 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1756800 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 413536 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1860128 (magic 0x44535446, 1 components)
+test val: 2
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+ts 0: descriptor found in shm at offset 1963456 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 516864 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2066784 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2170112 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 620192 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2273440 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 723520 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2376768 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2480096 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 826848 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2583424 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2686752 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 930176 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2790080 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2893408 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1033504 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2996736 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3100064 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1136832 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3203392 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3306720 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1240160 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3410048 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3513376 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 103552 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3616704 (magic 0x44535446, 1 components)
+test val: 2
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+ts 0: descriptor found in shm at offset 3720032 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 206880 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3823360 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3926688 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1343488 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4030016 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4133344 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1446816 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4236672 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4340000 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1550144 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4443328 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4546656 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 310208 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4649984 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4753312 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4856640 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1653472 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4959968 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5063296 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1756800 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5166624 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5269952 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 413536 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5373280 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5476608 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1860128 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5579936 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5683264 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1963456 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5786592 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5889920 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 516864 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 5993248 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6096576 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2066784 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6199904 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6303232 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2170112 (magic 0x44535446, 1 components)
+test val: 2
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+ts 0: descriptor found in shm at offset 6406560 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6509888 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 620192 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6613216 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6716544 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2273440 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6819872 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 6923200 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 723520 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7026528 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7129856 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2376768 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7233184 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7336512 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2480096 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7439840 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7543168 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 826848 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7646496 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7749824 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2583424 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7853152 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 7956480 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2686752 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8059808 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8163136 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 930176 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8266464 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8369792 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2790080 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8473120 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8576448 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2893408 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8679776 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8783104 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1033504 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8886432 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 8989760 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 2996736 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9093088 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9196416 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3100064 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9299744 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9403072 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1136832 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9506400 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9609728 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3203392 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9713056 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9816384 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3306720 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 9919712 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10023040 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1240160 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10126368 (magic 0x44535446, 1 components)
+test val: 2
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+ts 0: descriptor found in shm at offset 10229696 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3410048 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10333024 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10436352 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3513376 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10539680 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10643008 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 103552 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10746336 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10849664 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3616704 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 10952992 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11056320 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3720032 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11159648 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11262976 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 206880 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11366304 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11469632 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3823360 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11572960 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11676288 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 3926688 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11779616 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11882944 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1343488 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 11986272 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12089600 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4030016 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12192928 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12296256 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4133344 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12399584 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12502912 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1446816 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12606240 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12709568 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4236672 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12812896 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 12916224 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4340000 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13019552 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13122880 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 1550144 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13226208 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13329536 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4443328 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13432864 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13536192 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13639520 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4546656 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13742848 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 310208 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13846176 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 13949504 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 4649984 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 14052832 (magic 0x44535446, 1 components)
+test val: 2
+ts 0: descriptor found in shm at offset 14156160 (magic 0x44535446, 1 components)
+test val: 2
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok
+[17:30:58] STATUS: all microslices of component 0 are correct
+[17:30:58] STATUS: timeslice: 0ok

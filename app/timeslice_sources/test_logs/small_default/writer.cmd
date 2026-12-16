@@ -1,0 +1,1 @@
+/home/htc/jschlieffen/flesnet_sink/flesnet/build/./tsclient -i file:/scratch/htc/jschlieffen/tsa_files_sink/small.tsa -o shm:fles_in --log-file /home/htc/jschlieffen/flesnet_sink/flesnet/app/timeslice_sources/test_logs/small_default/writer.log --log-file-level STATUS 

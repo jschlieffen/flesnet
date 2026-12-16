@@ -21,6 +21,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <boost/interprocess/exceptions.hpp>
 
 namespace fles {
 
@@ -72,9 +73,6 @@ TimesliceShmBuffer::~TimesliceShmBuffer() {
 void TimesliceShmBuffer::send_work_item(tsb::TsId id,
                                         const tsb::StDescriptor& ts_desc,
                                         std::uint64_t user_data) {
-  auto* base = static_cast<std::byte*>(m_managed_shm->get_address());
-  const auto segment_size = m_managed_shm->get_size();
-
   TimesliceDescriptor d{};
   d.index = static_cast<uint64_t>(id);
   d.start_time = ts_desc.start_time_ns;
@@ -82,36 +80,87 @@ void TimesliceShmBuffer::send_work_item(tsb::TsId id,
   d.flags = ts_desc.flags;
   d.num_components = ts_desc.components.size();
 
-  TimesliceShmWorkItem item{};
-  item.shm_uuid = m_shm_uuid;
-  item.shm_identifier = m_shm_identifier;
-  item.ts_desc = d;
+  std::vector<TimesliceComponentDescriptor> tsc_desc;
+  std::vector<std::ptrdiff_t> offsets;
+  tsc_desc.reserve(ts_desc.components.size());
+  offsets.reserve(ts_desc.components.size());
   for (const auto& c : ts_desc.components) {
-    if (c.ms_data_offset < 0 ||
-        static_cast<std::size_t>(c.ms_data_offset) > segment_size ||
-        c.ms_data_size > segment_size - c.ms_data_offset) {
-      throw std::out_of_range(
-          std::format("timeslice {}: component data outside of shared memory "
-                      "segment '{}'",
-                      id, m_shm_identifier));
-    }
     TimesliceComponentDescriptor tscd{};
     tscd.ts_num = static_cast<uint64_t>(id);
     tscd.offset = 0; // unused
     tscd.size = c.ms_data_size;
     tscd.num_microslices = c.num_microslices;
     tscd.flags = c.flags;
-    item.data.push_back(
-        m_managed_shm->get_handle_from_address(base + c.ms_data_offset));
-    item.tsc_desc.push_back(tscd);
+    tsc_desc.push_back(tscd);
+    offsets.push_back(c.ms_data_offset);
+  }
+
+  publish(d, tsc_desc, offsets, user_data);
+}
+
+void TimesliceShmBuffer::send_work_item(
+    const TimesliceDescriptor& ts_desc,
+    const std::vector<TimesliceComponentDescriptor>& tsc_desc,
+    const std::vector<std::ptrdiff_t>& component_offsets,
+    std::uint64_t user_data) {
+  publish(ts_desc, tsc_desc, component_offsets, user_data);
+}
+
+void TimesliceShmBuffer::publish(
+    const TimesliceDescriptor& ts_desc,
+    const std::vector<TimesliceComponentDescriptor>& tsc_desc,
+    const std::vector<std::ptrdiff_t>& component_offsets,
+    std::uint64_t user_data) {
+  const tsb::TsId id = ts_desc.index;
+  auto* base = static_cast<std::byte*>(m_managed_shm->get_address());
+  const auto segment_size = m_managed_shm->get_size();
+
+  if (tsc_desc.size() != component_offsets.size() ||
+      ts_desc.num_components != tsc_desc.size()) {
+    throw std::invalid_argument(std::format(
+        "timeslice {}: inconsistent number of components", id));
+  }
+
+  TimesliceShmWorkItem item{};
+  item.shm_uuid = m_shm_uuid;
+  item.shm_identifier = m_shm_identifier;
+  for (std::size_t c = 0; c < tsc_desc.size(); ++c) {
+    const std::ptrdiff_t offset = component_offsets[c];
+    const std::uint64_t size = tsc_desc[c].size;
+    if (offset < 0 || static_cast<std::size_t>(offset) > segment_size ||
+        size > segment_size - offset) {
+      throw std::out_of_range(
+          std::format("timeslice {}: component data outside of shared memory "
+                      "segment '{}'",
+                      id, m_shm_identifier));
+    }
+    item.data.push_back(m_managed_shm->get_handle_from_address(base + offset));
+  }
+
+  // Write the descriptors into the shared memory, next to the data. The block
+  // is owned by this buffer and freed in try_receive_completion().
+  try {
+    item.desc_handle =
+        TimesliceShmDescriptorBlock::create(*m_managed_shm, ts_desc, tsc_desc);
+  } catch (const boost::interprocess::bad_alloc&) {
+    throw std::runtime_error(std::format(
+        "timeslice {}: no room for the descriptors in shared memory segment "
+        "'{}'",
+        id, m_shm_identifier));
   }
 
   std::vector<std::byte> bytes = tsb::to_bytes(item);
   std::string bytes_str(reinterpret_cast<const char*>(bytes.data()),
                         bytes.size());
   const ItemID item_id = m_next_item_id++;
-  m_producer.send_work_item(item_id, bytes_str);
-  m_outstanding.emplace(item_id, Completion{id, user_data});
+  try {
+    m_producer.send_work_item(item_id, bytes_str);
+  } catch (...) {
+    TimesliceShmDescriptorBlock::deallocate(*m_managed_shm, item.desc_handle);
+    throw;
+  }
+  m_outstanding.emplace(
+      item_id, Outstanding{Completion{id, user_data}, item.desc_handle});
 }
 
 std::optional<TimesliceShmBuffer::Completion>
@@ -123,7 +172,9 @@ TimesliceShmBuffer::try_receive_completion() {
       ERROR("Invalid item with id {}", item_id);
       continue;
     }
-    Completion completion = it->second;
+    Completion completion = it->second.completion;
+    TimesliceShmDescriptorBlock::deallocate(*m_managed_shm,
+                                            it->second.desc_handle);
     m_outstanding.erase(it);
     return completion;
   }

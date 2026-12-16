@@ -1,0 +1,1 @@
+/home/htc/jschlieffen/flesnet_sink/flesnet/build/./timeslice_sources -i shm:fles_in -I /scratch/htc/jschlieffen/tsa_files_sink/small.tsa -I /scratch/htc/jschlieffen/tsa_files_sink/multicomp.tsa -c 1 --log-file /home/htc/jschlieffen/flesnet_sink/flesnet/app/timeslice_sources/test_logs/two_archives/reader.log --log-file-level STATUS 

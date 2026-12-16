@@ -8,6 +8,9 @@
 #include "ItemDistributor.hpp"
 #include "ItemProducer.hpp"
 #include "SubTimeslice.hpp"
+#include "TimesliceComponentDescriptor.hpp"
+#include "TimesliceDescriptor.hpp"
+#include <vector>
 #include <boost/interprocess/managed_shared_memory.hpp>
 #include <boost/uuid/uuid.hpp>
 #include <cstddef>
@@ -92,6 +95,11 @@ public:
                       const tsb::StDescriptor& ts_desc,
                       std::uint64_t user_data = 0);
 
+  void send_work_item(const TimesliceDescriptor& ts_desc,
+                    const std::vector<TimesliceComponentDescriptor>& tsc_desc,
+                    const std::vector<std::ptrdiff_t>& component_offsets,
+                    std::uint64_t user_data = 0);
+
   /// Announce that no more timeslices will follow.
   void send_end_of_stream() { m_producer.send_end_of_stream(); }
 
@@ -102,6 +110,10 @@ public:
   [[nodiscard]] bool empty() const { return m_outstanding.empty(); }
 
 private:
+  void publish(const TimesliceDescriptor& ts_desc,
+               const std::vector<TimesliceComponentDescriptor>& tsc_desc,
+               const std::vector<std::ptrdiff_t>& component_offsets,
+               std::uint64_t user_data);
   std::string m_shm_identifier;    ///< shared memory identifier
   boost::uuids::uuid m_shm_uuid{}; ///< shared memory UUID
   std::size_t m_buffer_size;       ///< buffer size in bytes
@@ -119,9 +131,12 @@ private:
   std::thread m_distributor_thread; ///< runs the item distributor
 
   ItemID m_next_item_id = 0; ///< number of the next work item
-
+  struct Outstanding {
+    Completion completion;     ///< handed back to the caller
+    std::ptrdiff_t desc_handle; ///< descriptor block, freed on completion
+  };
   /// The timeslices of the outstanding work items
-  std::map<ItemID, Completion> m_outstanding;
+  std::map<ItemID, Outstanding> m_outstanding;
 };
 
 } // namespace fles
