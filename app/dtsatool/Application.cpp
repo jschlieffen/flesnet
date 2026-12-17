@@ -49,15 +49,33 @@ Application::Application(Parameters const& par) : par_(par){
     }
         if (par_.create_dtsa()){
         uint64_t offset = 0;
-        for (uint64_t i = 0; i <= par_.num_ts()*(par_.timeslice_size()); i++){
+        uint64_t ms_index = 0;
+        uint64_t timeslice_count = 0;
+        uint64_t component_count = 0;
+        for (uint64_t i = 0; i <= par_.num_ts()*(par_.timeslice_size()*par_.components()); i++){
             generated_descriptors.push_back(std::make_shared<fles::MicrosliceDescriptor>(
-                static_cast<fles::MicrosliceDescriptor>(PatternGenerator(i,
+                static_cast<fles::MicrosliceDescriptor>(PatternGenerator(ms_index,
                                                                         par_.content_size_min(),
                                                                         par_.content_size_max(),
                                                                         offset))
                 )
             );
             offset += generated_descriptors[i]->size;
+            ms_index++;
+            if (ms_index == par.timeslice_size()+timeslice_count){
+              component_count++;
+              
+              //std::cout<<ms_index<<std::endl;
+              if (component_count == par.components()){
+                //std::cout<<"test1234"<<std::endl;
+                timeslice_count++;
+                
+                component_count = 0;
+              }
+              ms_index=timeslice_count;
+            }
+
+
         
         }
     }
@@ -113,13 +131,7 @@ fles::TDescriptor Application::create_new_descriptor_ts(uint64_t ts_index, uint6
   std::vector component_sizes(par_.components(), par_.timeslice_size()/par_.components());
   uint64_t remainder = par_.timeslice_size() % par_.components();
   for (uint64_t tsc = 0; tsc < par_.components(); tsc++){
-    uint64_t num_ms;
-    if (tsc < remainder){
-        num_ms = component_sizes[tsc]++;
-    }
-    else{
-        num_ms = component_sizes[tsc];
-    }
+    uint64_t num_ms = ts_num_corems;
     TD.append_component(num_ms);
     for (uint64_t msc = 0; msc < num_ms; msc++){
       fles::MicrosliceDescriptor ms_desc= *generated_descriptors[i];
@@ -220,7 +232,8 @@ void Application::run() {
 
         for (unsigned long j = 0; j < par_.num_ts(); j++){
             fles::TDescriptor TD = create_new_descriptor_ts(ts_index, ts_pos, par_.timeslice_size(), i);
-            i += par_.timeslice_size();
+            i += par_.timeslice_size()*par_.components();
+            ts_index++;
             std::shared_ptr<fles::TDescriptor> test = std::make_shared<fles::TDescriptor> (TD);
             sink->put(std::make_shared<fles::TDescriptor> (TD));
             ++count_;

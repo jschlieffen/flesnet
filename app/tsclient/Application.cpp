@@ -270,6 +270,8 @@ std::shared_ptr<fles::Timeslice> Application::create_microslices(uint8_t*& conte
   for (uint64_t tsc = 0; tsc < ts->num_components(); tsc++) {
     uint64_t num_ms = ts->num_microslices(tsc);
     TSBuild.append_component(num_ms);
+    std::cout<<"num ms: "<<num_ms<<std::endl;
+    std::cout<<"num core ms: "<<ts->num_core_microslices()<<std::endl;
     for (uint64_t msc = 0; msc < (ts->num_core_microslices()); msc++){ //overlap berücksichtigen
       fles::MicrosliceDescriptor ms_desc = ts->descriptor(tsc, msc);  
       data_size = ms_desc.size;
@@ -391,9 +393,13 @@ void Application::run() {
       }
       L_(debug)<<"preprocessing finished. starting with distribution to the shm";
       auto t1 = std::chrono::high_resolution_clock::now();
-      for (std::shared_ptr<const fles::TDescriptor> ts : test_vec){
+      for (std::shared_ptr<const fles::TDescriptor> ts : test_vec) {
         for (auto& sink : sinks_descriptor){
           sink->put(ts);
+    	
+	auto now = std::chrono::system_clock::now();
+    	std::time_t now_time = std::chrono::system_clock::to_time_t(now);
+    	std::cout<<"putting timeslice into shm: "<<ts->index()<< " at: "<<std::ctime(&now_time)<<std::endl;
         ts.reset();
         ++count_;
         }

@@ -31,8 +31,8 @@ void Parameters::parse_options(int argc, char* argv[]){
         << "\t dtsatool -D 1 -i input.dtsa";
     po::options_description general("General options");
     auto general_add = general.add_options();
-    general_add("version,V","print version string");
-    general_add("help,h","produce help message");
+    fles::add_general_options(general);
+    logging::add_program_options(general);
 
     po::options_description source("Source options");
     auto source_add = source.add_options();
